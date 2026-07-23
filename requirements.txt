@@ -1,0 +1,21 @@
+# داده‌ها و ابزارهای ریاضی
+pandas
+numpy
+yfinance
+
+# مصورسازی و تحلیل اکتشافی (EDA)
+matplotlib
+seaborn
+scikit-learn
+
+# رابط کاربری و وب
+streamlit
+plotly
+
+# یادگیری عمیق (LSTM)
+torch
+
+# بخش هوش مصنوعی و متنی (Scraper & LLM)
+beautifulsoup4
+requests
+openai
